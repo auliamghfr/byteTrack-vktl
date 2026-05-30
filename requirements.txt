@@ -15,6 +15,7 @@ lap
 motmetrics
 filterpy
 h5py
+ultralytics>=8.0.0
 
 # verified versions
 onnx==1.8.1
